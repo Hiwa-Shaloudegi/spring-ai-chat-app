@@ -1,2 +1,17 @@
 /mvnw text eol=lf
 *.cmd text eol=crlf
+
+# Force Java to be detected as main language
+*.java linguist-detectable=true
+
+# Ignore frontend and build stuff
+*.js linguist-detectable=false
+*.ts linguist-detectable=false
+*.css linguist-detectable=false
+*.html linguist-detectable=false
+*.json linguist-detectable=false
+*.map linguist-detectable=false
+
+# Ignore generated code in target/ and build/
+target/* linguist-vendored
+build/* linguist-vendored
